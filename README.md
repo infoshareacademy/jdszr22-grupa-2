@@ -1,0 +1,1 @@
+# jdszr22-grupa-2
